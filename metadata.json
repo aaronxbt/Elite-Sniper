@@ -1,0 +1,6 @@
+{
+  "name": "Elite Sniper Platform",
+  "description": "An institutional-grade Forex & Crypto scanner and signal platform leveraging ICT, SMC, and Candle Range Theory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
